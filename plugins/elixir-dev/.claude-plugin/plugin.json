@@ -1,6 +1,6 @@
 {
   "name": "elixir-dev",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Development guidance for Elixir, Phoenix, Ecto, OTP, and Oban",
   "author": {
     "name": "George Guimarães"

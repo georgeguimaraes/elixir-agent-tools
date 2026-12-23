@@ -10,7 +10,7 @@ The experiment found no correctness benefit from the tested reminders. It doesn'
 | [otp](../../plugins/elixir-dev/skills/otp/SKILL.md) | Delete the basic concurrency table, abstraction decision tree, storage catalog, and repeated process rules. Baseline handled responsive work, busy rejection, failure replies, and recovery. Remove the misleading continuation and await claims along with their tutorial blocks. |
 | [oban](../../plugins/elixir-dev/skills/oban/SKILL.md) | Delete basic worker templates, repeated error-handling advice, and the broken enqueue example. Baseline handled downstream enqueue failure and polling deadlines. Remove the incorrect Pro examples rather than expanding them into a versioned API reference. |
 
-Every condition explicitly receives `unbuffer`, so the comparison says nothing about whether Astra would choose it unaided. It stays because you require it inside coding agents. The common prompt also requests relevant checks and preserves interfaces, so baseline means no extra domain skills, not no instructions.
+The original experiment supplied `unbuffer` in every condition, so it could not measure whether Astra would choose it independently. The baseline used the same instructions to run relevant checks and preserve interfaces as the other conditions.
 
 The [documentation audit](doc-audit.md) establishes which existing claims are wrong. Deleting those claims is justified independently of whether a skill helps. Keeping a pointer to installed-version docs is a maintenance choice, not a behavior improvement isolated by this experiment.
 

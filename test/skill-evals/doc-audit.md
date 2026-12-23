@@ -39,7 +39,7 @@ Official documentation checked includes Elixir 1.20.4, Ecto 3.14.2, Ecto SQL 3.1
 
 ## Revised editing approach
 
-First remove incorrect constraints and repair examples. Then remove duplicated warnings and tutorial material that adds no task-specific decision. Keep the user's explicit unbuffer and verification preferences. Add a compact instruction to consult installed-version dependency rules and documentation.
+First remove incorrect constraints and repair examples. Then remove duplicated warnings and tutorial material that adds no task-specific decision. Keep the Mix verification steps. Add a compact instruction to consult installed-version dependency rules and documentation.
 
 Documentation establishes API correctness, not whether Astra reliably makes the right decision without the skill. No controlled with/without-skill evaluation was run in this audit. Claims that a borderline section is redundant remain hypotheses until tested on representative tasks. There is no evidence-based target line count.
 
